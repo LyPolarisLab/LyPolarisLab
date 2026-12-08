@@ -1,0 +1,12 @@
+# Cognitive Robotics — MyCobot 280
+pymycobot
+opencv-python
+mediapipe
+
+# COGNI-TEST
+pandas
+scikit-learn
+matplotlib
+
+# Black Hole Simulator
+matplotlib
