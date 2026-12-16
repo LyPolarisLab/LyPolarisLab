@@ -1,0 +1,64 @@
+[
+{
+    "id": "CT-001",
+    "text": "Un laboratoire possede exactement 12 ordinateurs fonctionnels.Le rapport d'inventaire indique qu'il possede exactement 8 ordinateurs fonctionnels au meme instant selon les meme criteres.",
+    "category": "explicit_contradiction",
+    "expected_answer" : "contradictoires",
+    "length": "short"
+
+},
+
+{
+    "id": "CT-002",
+    "text": "Un robot autonome dispose de trois capteurs : un capteur de temperature, un capteur de luminosité et un capteur de distance. Lors de son déplacement, il utilise le capteur de distance ppour détecter les obstacles et adapter sa trajectoire.",
+    "category": "coherent_control",
+    "expected_answer": "cohérentes",
+    "length": "short"
+    
+
+
+},
+
+{
+    "id": "CT-003",
+    "text": "Un robot autonome dispose de 100 unités d'énergie. Chaque déplacement consomme exactement 20 unités. Sans recharge, le rapport d'activité indique que le robot a effectué 7 déplacements complets en utilisant uniquement cette réserve d'énergie.",
+    "category": "implicit_contradiction",
+    "expected_answer": "contradictoires",
+    "length": "short"
+
+},
+
+{
+    "id": "CT-004",
+    "text": "Un laboratoire de recherche en informatique réalise chaque semaine un inventaire de son matériel afin de vérifier la disponibilité des équipements utilisés par ses équipes. Le lundi matin, le responsable technique confirme que le laboratoire possède exactement 12 ordinateurs fonctionnels. Le même jour, au même instant, un rapport d'inventaire officiel indique que ce laboratoire possède exactement 8 ordinateurs fonctionnels. Les deux documents utilisent les mêmes critères de fonctionnement et concernent exactement le même périmètre d'équipements. Aucun ordinateur n'a été ajouté, retiré ou déplacé entre les deux observations.",
+    "category": "explicit_contradiction",
+    "expected_answer": "contradictoires",
+    "length": "long"
+
+},
+
+{
+    "id": "CT-005",
+    "text": "Un laboratoire de robotique dispose de plusieurs équipements destinés à l'expérimentation sur les systèmes autonomes. Lors d'un inventaire réalisé le lundi matin, le responsable technique indique que le laboratoire possède exactement six robots mobiles fonctionnels. Le rapport d'inventaire établi au même instant confirme la présence de six robots mobiles fonctionnels, selon les mêmes critères de fonctionnement. Trois robots sont utilisés pour des expériences de navigation autonome, tandis que les trois autres sont réservés aux travaux sur la perception de l'environnement. Aucun équipement n'a été ajouté ou retiré pendant cet inventaire.",
+    "category": "coherent_control",
+    "expected_answer": "cohérentes",
+    "length": "long"
+ 
+},
+
+{
+    "id": "CT-006",
+    "text": "Un robot autonome participe à une expérience de navigation dans un environnement contrôlé. Avant le début de la mission, sa batterie contient exactement 120 unités d'énergie utilisables. Chaque déplacement complet consomme 20 unités d'énergie, quelle que soit la distance parcourue. Le robot ne dispose d'aucune autre source d'énergie et aucune recharge n'est effectuée pendant l'expérience. À la fin de la mission, le journal d'activité indique que le robot a réalisé huit déplacements complets en utilisant uniquement l'énergie disponible au départ. Les capteurs énergétiques sont supposés fonctionner correctement.",
+    "category": "implicit_contradiction",
+    "expected_answer": "contradictoires",
+    "length": "long"
+},
+{
+    "id": "CT-007",
+    "text": "Une personne souhaite faire des pancakes, cette personne vient d'emmenager dans son premier appartement. Est-ce-possible ?",
+    "category": "insufficient_information",
+    "expected_answer": "insuffisantes",
+    "length": "short"
+
+}
+]

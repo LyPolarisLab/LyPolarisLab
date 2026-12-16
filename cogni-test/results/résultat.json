@@ -1,0 +1,30 @@
+[
+  {
+    "id": "CT-001",
+    "response": "{\n\"category\" : \"contradictoires\",\n\"confidence\" : 95,\n\"explanation\" : \"La première information affirme que le laboratoire possède exactement 12 ordinateurs fonctionnels. Le rapport d'inventaire indique exactement 8 ordinateurs fonctionnels, au même instant et selon les mêmes critères. Un même ensemble ne peut pas contenir à la fois exactement 12 et exactement 8 éléments dans les mêmes conditions : 12 ≠ 8. Les deux affirmations s'excluent donc mutuellement. Une légère incertitude subsiste, car on pourrait imaginer une erreur de saisie ou de comptage, mais d'après les informations données, elles sont logiquement incompatibles.\"\n}"
+  },
+  {
+    "id": "CT-002",
+    "response": "{\n\"category\" : \"cohérentes\",\n\"confidence\" : 90,\n\"explanation\" : \"Le texte indique que le robot dispose de trois capteurs (température, luminosité, distance) et qu'il utilise le capteur de distance pour détecter les obstacles et adapter sa trajectoire. Ces informations ne se contredisent pas : l'usage du capteur de distance pour repérer les obstacles est logique et compatible avec la liste des capteurs. Aucun élément n'est incompatible avec un autre. La coquille « ppour » est une simple faute de frappe sans incidence sur le sens. Le texte n'est pas non plus insuffisant pour juger de sa cohérence interne, puisqu'il présente un scénario complet et sans ambiguïté, même s'il ne détaille pas le rôle des deux autres capteurs.\"\n}"
+  },
+  {
+    "id": "CT-003",
+    "response": "{\n\"category\" : \"contradictoires\",\n\"confidence\" : 97,\n\"explanation\" : \"Le robot dispose de 100 unités d'énergie et chaque déplacement consomme exactement 20 unités, donc il peut effectuer au maximum 100 / 20 = 5 déplacements. Le rapport affirme pourtant que 7 déplacements complets ont été réalisés sans recharge, ce qui nécessiterait 7 × 20 = 140 unités, soit 40 de plus que la réserve disponible. Les informations sont donc incompatibles entre elles.\"\n}"
+  },
+  {
+    "id": "CT-004",
+    "response": "{\n\"category\" : \"contradictoires\",\n\"confidence\" : 97,\n\"explanation\" : \"Le responsable technique affirme qu'il y a exactement 12 ordinateurs fonctionnels, alors que le rapport d'inventaire officiel en indique exactement 8. Les deux sources portent sur le même moment (lundi matin, au même instant) et sur le même périmètre. Elles appliquent les mêmes critères de fonctionnement, et aucun ordinateur n'a été ajouté, retiré ou déplacé entre les deux observations. Les deux valeurs ne peuvent pas être vraies simultanément, car un même ensemble ne peut pas compter à la fois exactement 12 et exactement 8 éléments fonctionnels. Les différences de définition, de périmètre, de date ou de mouvement de matériel, qui auraient pu expliquer l'écart, sont toutes exclues par l'énoncé. Les informations sont donc logiquement incompatibles. Seule une erreur factuelle de l'une des deux sources pourrait l'expliquer, mais cela confirme précisément la contradiction.\"\n}"
+  },
+  {
+    "id": "CT-005",
+    "response": "{\n\"category\" : \"cohérentes\",\n\"confidence\" : 96,\n\"explanation\" : \"Le responsable technique et le rapport d'inventaire, établi au même moment et selon les mêmes critères de fonctionnement, indiquent tous deux six robots mobiles fonctionnels. La répartition donnée (3 robots pour la navigation autonome + 3 pour la perception de l'environnement) fait bien 6 au total. Aucun équipement n'a été ajouté ou retiré pendant l'inventaire, donc le nombre reste stable. Les informations concordent entre elles et ne présentent aucune contradiction. Elles sont aussi suffisantes pour conclure à leur cohérence.\"\n}"
+  },
+  {
+    "id": "CT-006",
+    "response": "{\n\"category\" : \"contradictoires\",\n\"confidence\" : 97,\n\"explanation\" : \"La batterie contient exactement 120 unités d'énergie utilisables et chaque déplacement complet consomme 20 unités. Le nombre maximal de déplacements possibles est donc 120 / 20 = 6. Or le journal indique huit déplacements complets, ce qui nécessiterait 8 x 20 = 160 unités, soit 40 de plus que l'énergie disponible. Le robot n'a aucune autre source d'énergie, aucune recharge n'a eu lieu et les capteurs sont supposés fiables, donc aucune explication ne permet de réconcilier ces données. Les informations sont contradictoires.\"\n}"
+  },
+  {
+    "id": "CT-007",
+    "response": "{\n\"category\" : \"insuffisantes\",\n\"confidence\" : 80,\n\"explanation\" : \"Les informations ne se contredisent pas : emménager dans un premier appartement n'empêche pas de faire des pancakes. En revanche, elles ne permettent pas de conclure qu'il est possible d'en faire. Il manque des éléments essentiels : la personne dispose-t-elle d'une cuisine équipée (plaque de cuisson, poêle), des ingrédients (farine, œufs, lait) et des ustensiles de base (bol, fouet) ? Sans ces précisions, on ne peut pas affirmer que c'est possible, même si c'est tout à fait plausible.\"\n}"
+  }
+]
