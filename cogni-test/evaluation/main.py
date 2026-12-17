@@ -22,7 +22,7 @@ api_key = os.getenv("ANTHROPIC_API_KEY")
 # encoding='utf-8' répond à ta question : c'est ce qui permet de lire correctement
 # les accents (é, è, à…). Sans ça, Windows pourrait afficher des caractères bizarres.
 # Le "with" ferme automatiquement le fichier une fois qu'on a fini de le lire.
-with open(os.path.join(os.path.dirname(__file__), '..', 'scenarios', 'scenarios.json'), 'r', encoding='utf-8') as fichier:
+with open('C:\\Users\\WORLD\\Desktop\\Cogni-test\\scenarios.json','r', encoding='utf-8') as fichier:
     # json.load transforme le texte JSON en données Python (ici une liste de scénarios)
     donnees = json.load(fichier)
 
@@ -91,7 +91,7 @@ Ne mets pas de backticks dans tes réponses
     # La réponse de Claude arrive sous forme de liste de blocs : on prend le premier
     # bloc ([0]) et on garde uniquement son texte (.text).
     # Attention : on réutilise le nom "texte", donc l'ancien contenu (le scénario) est remplacé.
-    texte = message.content[0].text
+    texte = next(block.text for block in message.content if block.type == "text")
 
     # On ajoute à notre liste un petit dictionnaire : l'identifiant du scénario + la réponse de Claude
     resultats.append({"id": scenario["id"], "response":texte})
@@ -109,5 +109,4 @@ Ne mets pas de backticks dans tes réponses
 # puis json.dump y écrit la liste des résultats au format JSON.
 # - indent=2 : met le fichier en forme avec des retraits, pour qu'il soit lisible
 # - ensure_ascii=False : garde les accents tels quels au lieu de les remplacer par des codes (\u00e9…)
-results_path = os.path.join(os.path.dirname(__file__), '..', 'results', 'résultat.json')
-donnees_json=json.dump(resultats, open(results_path, 'w', encoding='utf-8'), indent=2, ensure_ascii=False)
+donnees_json=json.dump(resultats, open('résultat.json', 'w', encoding='utf-8'), indent=2, ensure_ascii=False)

@@ -1,17 +1,14 @@
 # Analyse des réponses Claude API sur trois facteurs : contradictions, cohérence, insuffisance
 
-import os
 import pandas as pd
 import json
 from sklearn.metrics import confusion_matrix
 from sklearn.metrics import classification_report
 
-base_dir = os.path.dirname(__file__)
-
-with open(os.path.join(base_dir, '..', 'results', 'résultat.json'), encoding="utf-8") as f:
+with open("résultat.json", encoding="utf-8") as f:
     data_resultat= json.load(f)
 
-with open(os.path.join(base_dir, '..', 'scenarios', 'scenarios.json'), encoding="utf-8") as f_2:
+with open("scenarios.json", encoding="utf-8") as f_2:
     data_scénario=json.load(f_2)
 
 

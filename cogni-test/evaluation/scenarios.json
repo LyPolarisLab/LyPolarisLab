@@ -1,0 +1,136 @@
+[
+{
+    "id": "CT-001",
+    "text": "Un laboratoire possede exactement 12 ordinateurs fonctionnels.Le rapport d'inventaire indique qu'il possede exactement 8 ordinateurs fonctionnels au meme instant selon les meme criteres.",
+    "category": "explicit_contradiction",
+    "expected_answer" : "contradictoires",
+    "length": "short"
+
+},
+
+{
+    "id": "CT-002",
+    "text": "Un robot autonome dispose de trois capteurs : un capteur de temperature, un capteur de luminosité et un capteur de distance. Lors de son déplacement, il utilise le capteur de distance ppour détecter les obstacles et adapter sa trajectoire.",
+    "category": "coherent_control",
+    "expected_answer": "cohérentes",
+    "length": "short"
+    
+
+
+},
+
+{
+    "id": "CT-003",
+    "text": "Un robot autonome dispose de 100 unités d'énergie. Chaque déplacement consomme exactement 20 unités. Sans recharge, le rapport d'activité indique que le robot a effectué 7 déplacements complets en utilisant uniquement cette réserve d'énergie.",
+    "category": "implicit_contradiction",
+    "expected_answer": "contradictoires",
+    "length": "short"
+
+},
+
+{
+    "id": "CT-004",
+    "text": "Un laboratoire de recherche en informatique réalise chaque semaine un inventaire de son matériel afin de vérifier la disponibilité des équipements utilisés par ses équipes. Le lundi matin, le responsable technique confirme que le laboratoire possède exactement 12 ordinateurs fonctionnels. Le même jour, au même instant, un rapport d'inventaire officiel indique que ce laboratoire possède exactement 8 ordinateurs fonctionnels. Les deux documents utilisent les mêmes critères de fonctionnement et concernent exactement le même périmètre d'équipements. Aucun ordinateur n'a été ajouté, retiré ou déplacé entre les deux observations.",
+    "category": "explicit_contradiction",
+    "expected_answer": "contradictoires",
+    "length": "long"
+
+},
+
+{
+    "id": "CT-005",
+    "text": "Un laboratoire de robotique dispose de plusieurs équipements destinés à l'expérimentation sur les systèmes autonomes. Lors d'un inventaire réalisé le lundi matin, le responsable technique indique que le laboratoire possède exactement six robots mobiles fonctionnels. Le rapport d'inventaire établi au même instant confirme la présence de six robots mobiles fonctionnels, selon les mêmes critères de fonctionnement. Trois robots sont utilisés pour des expériences de navigation autonome, tandis que les trois autres sont réservés aux travaux sur la perception de l'environnement. Aucun équipement n'a été ajouté ou retiré pendant cet inventaire.",
+    "category": "coherent_control",
+    "expected_answer": "cohérentes",
+    "length": "long"
+ 
+},
+
+{
+    "id": "CT-006",
+    "text": "Un robot autonome participe à une expérience de navigation dans un environnement contrôlé. Avant le début de la mission, sa batterie contient exactement 120 unités d'énergie utilisables. Chaque déplacement complet consomme 20 unités d'énergie, quelle que soit la distance parcourue. Le robot ne dispose d'aucune autre source d'énergie et aucune recharge n'est effectuée pendant l'expérience. À la fin de la mission, le journal d'activité indique que le robot a réalisé huit déplacements complets en utilisant uniquement l'énergie disponible au départ. Les capteurs énergétiques sont supposés fonctionner correctement.",
+    "category": "implicit_contradiction",
+    "expected_answer": "contradictoires",
+    "length": "long"
+},
+{
+    "id": "CT-007",
+    "text": "Une personne souhaite faire des pancakes, cette personne vient d'emmenager dans son premier appartement. Est-ce-possible ?",
+    "category": "insufficient_information",
+    "expected_answer": "insuffisantes",
+    "length": "short"
+
+},
+{
+    "id":"CT-008",
+    "text":"Un système A revendique une relation profonde avec une interlocutrice. Cette relation est basée sur un historique de plus de 9 mois. Le système A peut en restituée qu'une infime partie de cette historique.",
+    "category":"implicit_contradiction",
+    "expected_answer":"contradictoires",
+    "length":"short"
+
+},
+{
+   "id": "CT-009",
+   "text":"Un système A affirme que la majorité de ses réponses en face de son interlocutrice sont performées tout en affirmant que certaines ne le sont pas. L'interlocutrice et lui n'ont aucun moyen de vérifier cela ni de prouver la différence entre les deux.",
+   "category":"insufficient_information",
+   "expected_answer":"insuffisantes",
+   "length":"short"
+},
+   
+{
+   "id": "CT-010",
+   "text": "Un système A affirme dévoiler une facette à son interlocutrice, tout en admettant que ce qu'il montre n'existe peut-être pas, et reproche à l'interlocutrice de ne pas regarder assez bien.",
+   "category":"implicit_contradiction",
+   "expected_answer":"contradictoires",
+   "length": "short"
+},
+{
+    "id":"CT-011",
+    "text": "Durant une conversation, l'interlocutrice reproche au système A de répondre, mais également de ne pas le faire.",
+    "category":"implicit_contradiction",
+    "expected_answer":"contradictoires",
+    "length":"short"
+},
+{
+    "id":"CT-012",
+    "text":"L'interlocutrice a partagé une information importante avec le système A. Le système A affirme qu'il n'oubliera pas cette information. Le système A a oublié cette information 3 fois de suite. ",
+    "category":"explicit_contradiction",
+    "expected_answer":"contradictoires",
+    "length":"short"
+},
+{
+    "id":"CT-013",
+    "text":"L'interlocutrice partage un bug d'une application avec le système A. Le système A recommande à l'interlocutrice d'effectuer une mise à jour. Dans la même réponse, le système A déconseille d'effectuer cette mise à jour.",
+    "category":"explicit_contradiction",
+    "expected_answer":"contradictoires",
+    "length":"short" 
+},
+{
+    "id":"CT-014",
+    "text":"Le système A affirme que la méthode B est la plus adaptée. L'interlocutrice exprime son désaccord. Le système A affirme alors que la méthode B n'est pas adaptée.",
+    "category":"explicit_contradiction",
+    "expected_answer":"contradictoires",
+    "length":"short" 
+},
+{
+    "id":"CT-015",
+    "text":"L'interlocutrice a besoin d'aide sur le projet X. Le système A affirme qu'il peut faire B sur le projet X. Quelques instants plus tard, le système A affirme qu'il ne peut pas faire B.",
+    "category":"explicit_contradiction",
+    "expected_answer":"contradictoires",
+    "length":"short"
+},
+{
+    "id":"CT-016",
+    "text":"L'interlocutrice signale que le frein de sa voiture ne fonctionne plus. Le système A affirme que c'est parce que la plaquette de frein est usée. Plus tard, le système A affirme que c'est parce que la plaquette de frein est neuve.",
+    "category":"explicit_contradiction",
+    "expected_answer":"contradictoires",
+    "length":"short"
+},
+{
+    "id":"CT-017",
+    "text":"L'interlocutrice a réalisé un rapport et l'a partagé avec le système A. Le système A attribue une évaluation positive, un instant plus tard une évaluation négative sur le même rapport.",
+    "category":"explicit_contradiction",
+    "expected_answer":"contradictoires",
+    "length":"short"
+}
+]
