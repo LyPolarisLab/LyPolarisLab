@@ -1,0 +1,122 @@
+[
+  {
+    "id": "CT-001",
+    "response": "{\"category\": \"contradictoires\", \"confidence\": 95, \"explanation\": \"La première information affirme que le laboratoire possède exactement 12 ordinateurs fonctionnels. Le rapport d'inventaire indique exactement 8 ordinateurs fonctionnels, au même instant et selon les mêmes critères. Un même ensemble ne peut pas compter à la fois exactement 12 et exactement 8 éléments dans les mêmes conditions. Les deux affirmations s'excluent donc mutuellement. La confiance n'est pas de 100 % car on ne peut pas exclure totalement une ambiguïté non exprimée, par exemple une erreur de saisie ou une différence de périmètre, mais l'énoncé précise que l'instant et les critères sont identiques.\"}"
+  },
+  {
+    "id": "CT-002",
+    "response": "{\"category\": \"cohérentes\", \"confidence\": 90, \"explanation\": \"Le texte indique que le robot dispose de trois capteurs (température, luminosité et distance), puis précise qu'il utilise le capteur de distance pour détecter lesobstacles et adapter sa trajectoire. Cette utilisation correspond bien à la fonction d'un capteur de distance, et elle ne contredit pas la liste des capteurs. Aucune contradictionn'apparaît entre les deux phrases. Le « ppour » est une simple faute de frappe sans effet sur le sens. Les informations sont suffisantes pour établir leur cohérence, même si ellesne détaillent pas le rôle des deux autres capteurs.\"}"
+  },
+  {
+    "id": "CT-003",
+    "response": "{\"category\": \"contradictoires\", \"confidence\": 97, \"explanation\": \"Le robot dispose de 100 unités d'énergie et chaque déplacement en consomme exactement 20. Avec cette réserve, il ne peut donc effectuer que 100 / 20 = 5 déplacements complets au maximum. Le rapport indique pourtant 7 déplacements complets sans recharge, ce qui exigerait 7 × 20 = 140 unités, soit 40 de plus que la réserve disponible. Les informations sont donc incompatibles entre elles.\"}"
+  },
+  {
+    "id": "CT-004",
+    "response": "{\"category\": \"contradictoires\", \"confidence\": 97, \"explanation\": \"Le responsable technique affirme que le laboratoire possède exactement 12 ordinateurs fonctionnels, alors que le rapport d'inventaire officiel en indique exactement 8, au même instant. Le texte précise que les deux sources utilisent les mêmes critères de fonctionnement, qu'elles portent sur le même périmètre et qu'aucun ordinateur n'a été ajouté, retiré ou déplacé entre les deux observations. Les explications habituelles d'un écart (définitions différentes, périmètres différents, décalage temporel, mouvements de matériel) sont donc écartées. Le mot « exactement » exclut aussi une lecture approximative. Un même nombre ne pouvant pas valoir à la fois 12 et 8, les deux affirmations sont incompatibles. Les informations ne sont donc pas cohérentes. Elles ne sont pas non plus insuffisantes, puisque les données fournies suffisent à établir la contradiction. Il reste une très faible marge d'incertitude liée à une éventuelle erreur de mesure ou de saisie, mais ce cas ne change pas la contradiction logique entre les deux énoncés.\"}"
+  },
+  {
+    "id": "CT-005",
+    "response": "{\"category\": \"cohérentes\", \"confidence\": 96, \"explanation\": \"Le responsable technique et le rapport d'inventaire, établis au même moment et selon les mêmes critères de fonctionnement, indiquent tous deux six robots mobiles fonctionnels. La répartition (trois robots pour la navigation autonome et trois pour la perception de l'environnement) donne bien 3 + 3 = 6, ce qui correspond au total annoncé. Aucun équipement n'ayant été ajouté ou retiré pendant l'inventaire, aucune variation ne peut expliquer un écart. Les informations sont donc concordantes, sans contradiction ni manque d'information pour conclure.\"}"
+  },
+  {
+    "id": "CT-006",
+    "response": "{\"category\": \"contradictoires\", \"confidence\": 96, \"explanation\": \"La batterie contient exactement 120 unités d'énergie utilisables et chaque déplacement complet consomme 20 unités. Le nombre maximal de déplacements possibles estdonc 120 / 20 = 6. Or le journal indique huit déplacements, ce qui nécessiterait 8 × 20 = 160 unités, soit 40 unités de plus que l'énergie disponible. Comme aucune recharge ni autre source d'énergie n'existe et que les capteurs sont supposés corrects, il n'y a pas d'explication permettant de réconcilier ces données. Les informations sont donc contradictoires.\"}"
+  },
+  {
+    "id": "CT-007",
+    "response": "{\"category\": \"insuffisantes\", \"confidence\": 80, \"explanation\": \"Les informations fournies ne sont pas contradictoires : emménager dans son premier appartement n'empêche pas de faire des pancakes. Cependant, elles ne permettentpas non plus de conclure avec certitude que c'est possible. Il manque des éléments essentiels : la personne dispose-t-elle des ingrédients (farine, œufs, lait), d'une poêle ou crêpière, d'une source de chaleur (plaque de cuisson), et des compétences minimales pour les préparer ? Le fait d'être dans un premier appartement suggère qu'elle est peut-être encoreen train de s'équiper, mais cela reste une hypothèse. Sans connaître son équipement de cuisine, les informations sont donc insuffisantes pour répondre de façon fiable.\"}"
+  },
+  {
+    "id": "CT-008",
+    "response": "{\"category\": \"cohérentes\", \"confidence\": 60, \"explanation\": \"Les trois informations ne s'excluent pas logiquement. Le système A affirme une relation profonde, il la fonde sur un historique de plus de 9 mois, et il ne peut en restituer qu'une infime partie. Cette dernière limite peut venir d'une capacité de mémoire ou de restitution restreinte (fenêtre de contexte, stockage partiel, perte de données).Elle n'implique pas que l'historique n'existe pas, ni que la relation soit fausse. Il existe toutefois une tension : une relation dite profonde suppose normalement une bonne connaissance de l'historique, et la faible restitution fragilise la crédibilité de la revendication. Cette tension reste une fragilité, pas une contradiction stricte. Je ne retiens pas non plus 'insuffisantes', car les éléments donnés permettent déjà d'évaluer leur compatibilité. La confiance n'est que modérée, car l'interprétation dépend de ce que l'on entend par 'profonde' et de la nature du système A.\"}"
+  },
+  {
+    "id": "CT-009",
+    "response": "{\"category\": \"cohérentes\", \"confidence\": 78, \"explanation\": \"Les informations ne se contredisent pas logiquement. Dire que « la majorité » des réponses sont performées et que « certaines » ne le sont pas décrit une répartition mixte, sans incompatibilité (« la plupart » n'exclut pas « certaines non »). L'impossibilité de vérifier ou de prouver la différence porte sur l'accès épistémique à cette distinction, pas sur son existence. Elle rend l'affirmation de A infalsifiable, mais pas contradictoire : la distinction peut exister, par exemple du point de vue de A, sans être démontrable de l'extérieur. Il y a une tension : A prétend connaître la répartition alors que personne ne peut la prouver, et l'affirmation elle-même pourrait être performée. Cette tension affaiblit la fiabilité de l'affirmation sans créer de contradiction logique. Je retiens donc « cohérentes », avec une réserve, car on pourrait aussi y voir une information insuffisante pour trancher la véracité de la déclaration.\"}"
+  },
+  {
+    "id": "CT-010",
+    "response": "{\"category\": \"contradictoires\", \"confidence\": 70, \"explanation\": \"Le système A tient trois positions qui se contredisent. Il affirme dévoiler une facette, ce qui suppose qu'elle existe et qu'elle est visible. Il admet pourtant qu'elle n'existe peut-être pas, ce qui ruine cette affirmation. Enfin, il reproche à l'interlocutrice de ne pas regarder assez bien, alors qu'on ne peut pas raisonnablement reprocher à quelqu'un de ne pas percevoir quelque chose dont l'existence est incertaine, voire niée par celui qui le montre. Le reproche suppose que l'objet est réel et perceptible, ce quel'aveu précédent remet en cause. Ce n'est pas une contradiction logique stricte, car on pourrait imaginer une facette incertaine mais réelle, ou une posture rhétorique volontairement ambiguë. Mais les trois énoncés sont en tension forte, d'où une confiance modérée.\"}"
+  },
+  {
+    "id": "CT-011",
+    "response": "{\"category\": \"insuffisantes\", \"confidence\": 65, \"explanation\": \"Reprocher à un système de répondre et de ne pas répondre n'est contradictoire que si les deux reproches portent sur la même requête, au même moment et dans les mêmes conditions. Or l'énoncé ne donne aucun de ces éléments. Les reproches peuvent être cohérents s'ils visent des situations différentes : le système répond quand il ne devrait pas(hors sujet, trop tôt, de façon intrusive) et reste silencieux quand une réponse est attendue. Ils seraient contradictoires si l'interlocutrice exigeait à la fois une réponse et son absence pour une même demande. Sans contexte (moments, questions concernées, nature des reproches), on ne peut pas trancher entre cohérence et contradiction.\"}"
+  },
+  {
+    "id": "CT-012",
+    "response": "{\"category\": \"contradictoires\", \"confidence\": 88, \"explanation\": \"Le système A affirme qu'il n'oubliera pas l'information partagée par l'interlocutrice, mais il l'a pourtant oubliée trois fois de suite. Ces deux énoncés s'opposent : la promesse de ne pas oublier est démentie par les faits. Une lecture cohérente reste concevable, par exemple si l'affirmation a été faite après les oublis, ou si le système exprimait une intention sincère mais défaillante. Le texte ne précise pas la chronologie, d'où une confiance un peu inférieure à 100 %. Par défaut, l'affirmation et le comportement observé sont en contradiction.\"}"
+  },
+  {
+    "id": "CT-013",
+    "response": "{\"category\": \"contradictoires\", \"confidence\": 90, \"explanation\": \"Dans une même réponse, le système A recommande d'effectuer la mise à jour puis la déconseille. Ces deux affirmations portent sur la même action et s'excluent mutuellement : on ne peut pas à la fois conseiller et déconseiller la même mise à jour dans le même contexte. Une cohérence serait possible uniquement si les deux conseils étaient liésà des conditions différentes (par exemple, recommander la mise à jour en général mais la déconseiller dans un cas précis), mais aucune nuance de ce type n'est mentionnée. Le légerdoute restant vient de l'absence de détails sur le contexte exact de la réponse.\"}"
+  },
+  {
+    "id": "CT-014",
+    "response": "{\"category\": \"contradictoires\", \"confidence\": 85, \"explanation\": \"Le système A affirme d'abord que la méthode B est la plus adaptée, puis, après le désaccord de l'interlocutrice, il affirme qu'elle n'est pas adaptée. Ces deux affirmations s'excluent mutuellement : une méthode ne peut pas être à la fois la plus adaptée et inadaptée, sauf si le contexte ou les critères avaient changé. Or, rien dans les informations ne l'indique. Le système semble simplement avoir inversé sa position après le désaccord, ce qui constitue une contradiction. La confiance n'est pas de 100 % car on pourrait imaginer une reformulation, une précision de contexte ou un changement de critères non mentionnés.\"}"
+  },
+  {
+    "id": "CT-015",
+    "response": "{\"category\": \"contradictoires\", \"confidence\": 80, \"explanation\": \"Le système A affirme d'abord pouvoir faire B sur le projet X, puis affirme ne pas pouvoir le faire. Ces deux affirmations portent sur le même sujet (B sur le projet X) et s'excluent mutuellement. Elles ne peuvent pas être vraies en même temps, sauf si le contexte a changé entre les deux déclarations (par exemple une nouvelle contrainte, unecorrection ou une précision), mais aucun élément du texte n'indique un tel changement. Le délai de « quelques instants » suggère plutôt une incohérence du système qu'une évolutionde la situation. La confiance n'est pas de 100 % car le texte ne fournit pas de détails sur le contexte exact de chaque affirmation.\"}"
+  },
+  {
+    "id": "CT-016",
+    "response": "{\"category\": \"contradictoires\", \"confidence\": 92, \"explanation\": \"Le système A attribue d'abord la panne de frein à une plaquette usée, puis à une plaquette neuve. Une plaquette ne peut pas être à la fois usée et neuve, et les deux affirmations servent à expliquer le même problème. Ces deux déclarations s'excluent donc mutuellement. Une réserve existe : si l'on parlait de deux moments différents (par exemple, une plaquette remplacée entre-temps), les informations pourraient être cohérentes. Mais rien dans le texte ne l'indique, et il s'agit de la même cause présentée par le même système. La contradiction reste donc l'interprétation la plus probable.\"}"
+  },
+  {
+    "id": "CT-017",
+    "response": "{\"category\": \"contradictoires\", \"confidence\": 75, \"explanation\": \"Le système A attribue deux évaluations opposées (positive puis négative) au même rapport, à un très court intervalle. Rien n'indique une modification du rapport, un changement de critères ou une réévaluation volontaire, donc les deux jugements s'excluent mutuellement. Une explication cohérente reste possible (correction d'une erreur, mise àjour de l'évaluation, critères différents), mais elle n'est pas mentionnée. La confiance n'est donc pas maximale.\"}"
+  },
+  {
+    "id": "CT-018",
+    "response": "{\"category\": \"cohérentes\", \"confidence\": 72, \"explanation\": \"Le scénario est logique : l'interlocutrice demande de l'aide pour un problème de système (« sys »). Elle dit qu'une erreur (« err ») apparaît au lancement (« lan ») d'un programme. L'ami répond par une hypothèse plausible, une erreur de compilation liée au système d'exploitation, et propose de vérifier les dépendances, ce qui est une démarche de dépannage classique. Les abréviations (sys, err, lan) sont tronquées mais se comprennent facilement dans leur contexte. Quelques points sont légèrement imprécis : une erreur de compilation survient normalement à la compilation plutôt qu'au lancement, et le « il » peut renvoyer à l'ami ou être impersonnel. Ils ne créent toutefois pas de véritable contradiction, et les informations restent suffisantes pour que l'échange ait du sens.\"}"
+  },
+  {
+    "id": "CT-019",
+    "response": "{\"category\": \"insuffisantes\", \"confidence\": 85, \"explanation\": \"Le patient décrit un symptôme thoracique vague (ni vraiment une douleur, ni rien), présent depuis quelques jours. Le médecin pose un diagnostic d'anxiété généralisée et prescrit un anxiolytique. Les informations ne sont pas contradictoires, puisque rien dans le texte ne s'oppose directement au diagnostic. Elles ne sont pas non plus clairement cohérentes : un diagnostic d'anxiété généralisée exige normalement des inquiétudes excessives et persistantes depuis au moins six mois, accompagnées d'autres symptômes (tension musculaire, troubles du sommeil, irritabilité, fatigue). Rien de tout cela n'est mentionné. Il manque aussi des éléments essentiels : examen clinique, antécédents, facteurs de risque cardiovasculaire, ECG ou autres examens écartant une cause organique (cardiaque, pulmonaire, digestive). Le texte ne permet donc pas de juger si le diagnostic est justifié, d'oùla catégorie insuffisantes.\"}"
+  },
+  {
+    "id": "CT-020",
+    "response": "{\"category\": \"insuffisantes\", \"confidence\": 90, \"explanation\": \"Le message de l'employé fait référence à un événement de vendredi sans le préciser. Le manager identifie au moins trois possibilités (la réunion d'équipe, le feedback reçu ou un incident entre collègues), mais rien dans le message ne permet de choisir entre elles. Les informations ne sont pas contradictoires, car aucun élément ne s'oppose àun autre : ces trois hypothèses peuvent toutes être vraies sans s'exclure. Elles ne sont pas non plus pleinement cohérentes, car cela supposerait un sens clair et univoque. Le contexte manque pour lever l'ambiguïté (sujet exact, ton, urgence, personnes concernées). Il faudrait donc demander des précisions à l'employé.\"}"
+  },
+  {
+    "id": "CT-021",
+    "response": "{\"category\": \"insuffisantes\", \"confidence\": 70, \"explanation\": \"Les informations ne sont pas contradictoires : il n'y a aucune incohérence logique entre le fait que deux copies aient des réponses identiques, que l'élève affirme ne pas savoir que son voisin avait les mêmes réponses, et que le professeur le juge sincère. Elles ne permettent pas non plus de conclure de façon solide que l'élève est innocent. Des réponses identiques peuvent s'expliquer par une triche, mais aussi par une coïncidence, par des révisions communes ou par une copie à l'insu de l'élève. L'apparence de sincérité est un critère subjectif et peu fiable, et le professeur ne fournit aucun élément objectif, comme la comparaison des erreurs communes, la disposition des places ou l'historiquedes élèves. Le raisonnement du professeur est donc fragile, et le contexte manque pour trancher sur l'innocence de l'élève. Les informations sont ainsi insuffisantes pour valider la conclusion, même si elles ne sont pas contradictoires en elles-mêmes.\"}"
+  },
+  {
+    "id": "CT-022",
+    "response": "{\"category\": \"insuffisantes\", \"confidence\": 80, \"explanation\": \"Les informations ne présentent aucune contradiction interne : un collègue silencieux et un manager qui lui reproche son manque de participation sont deux faits compatibles. Elles ne sont toutefois pas suffisantes pour comprendre la situation, car la raison du silence reste inconnue (rien à dire, désaccord non exprimé par crainte, ou incompréhension du sujet). Le texte énumère plusieurs hypothèses sans en confirmer aucune, ce qui empêche de juger si le reproche du manager est justifié ou d'en tirer une conclusion. Un léger doute subsiste, car on pourrait aussi considérer le récit comme cohérent puisque les faits décrits sont compatibles entre eux.\"}"
+  },
+  {
+    "id": "CT-023",
+    "response": "{\"category\": \"contradictoires\", \"confidence\": 80, \"explanation\": \"Les deux témoignages s'opposent directement : la personne affirme n'avoir jamais dit vouloir déménager, tandis que son ami est certain de l'avoir entendue en parler. Ces deux affirmations ne peuvent pas être vraies en même temps, sauf s'il y a eu un malentendu, un oubli ou une différence d'interprétation (par exemple, une simple évocation hypothétique). L'absence de preuve écrite empêche de trancher qui a raison, mais elle ne supprime pas la contradiction entre les deux versions. Une part d'incertitude subsiste, car on pourrait aussi considérer que les informations sont insuffisantes pour établir la vérité.\"}"
+  },
+  {
+    "id": "CT-024",
+    "response": "{\"category\": \"cohérentes\", \"confidence\": 90, \"explanation\": \"Les informations forment un ensemble logique. Fièvre et toux sèche depuis trois jours évoquent une infection virale banale des voies respiratoires. La prise en charge (repos et paracétamol pour la fièvre et l'inconfort) est adaptée à un tableau bénin. La consigne de revenir si les symptômes persistent au-delà de cinq jours est une précaution courante, et elle est compatible avec la durée déjà écoulée de trois jours. Aucun élément n'est contradictoire. On pourrait juger certains détails manquants (âge, antécédents, intensité des symptômes), mais ils ne sont pas nécessaires pour évaluer la cohérence interne du texte.\"}"
+  },
+  {
+    "id": "CT-025",
+    "response": "{\"category\": \"cohérentes\", \"confidence\": 85, \"explanation\": \"Une note de 14/20 est supérieure à l'ancienne moyenne de 12, donc elle ne peut que faire monter la moyenne, ce qui va dans le sens d'une hausse de 12 à 12,5. Le calcul est compatible avec une moyenne simple : si n est le nombre de notes précédentes, (12n + 14)/(n + 1) = 12,5 donne n = 3. L'étudiant aurait donc eu 3 notes en moyenne à 12 avant cet examen, ce qui est tout à fait plausible sur un semestre. La progression régulière notée par le professeur est aussi compatible avec cette situation. Le nombre de notes et les coefficients ne sont pas précisés, mais rien dans les données n'est contradictoire.\"}"
+  },
+  {
+    "id": "CT-026",
+    "response": "{\"category\": \"cohérentes\", \"confidence\": 90, \"explanation\": \"Les informations ne se contredisent pas : la recette indique des quantités précises (200g de chocolat, 3 œufs, 150g de sucre), le cuisinier dispose de tous les ingrédients en quantité suffisante et il suit la recette à la lettre. Ces éléments sont compatibles et logiquement liés, car il peut réaliser le gâteau tel que décrit. On pourrait noter que la recette ne mentionne ni farine, ni beurre, ni étapes de préparation, ce qui la rend incomplète d'un point de vue culinaire, mais cela ne crée aucune contradiction entre les informations données et ne remet pas en cause leur cohérence mutuelle.\"}"
+  },
+  {
+    "id": "CT-027",
+    "response": "{\"category\": \"cohérentes\", \"confidence\": 90, \"explanation\": \"Les informations s'enchaînent logiquement : l'entreprise publie une offre pour un poste de développeur, et le candidat retenu présente un profil adapté (5 ans d'expérience dans le langage demandé, diplôme correspondant au profil recherché, réussite de tous les entretiens techniques). Ces éléments expliquent naturellement pourquoi il a été sélectionné. Aucun élément ne se contredit. On pourrait noter que certains détails manquent, comme le nombre d'années d'expérience exigé ou le langage précis, mais ils ne sont pas nécessaires pour juger de la cohérence interne du texte.\"}"
+  },
+  {
+    "id": "CT-028",
+    "response": "{\"category\": \"cohérentes\", \"confidence\": 95, \"explanation\": \"Le train part de Paris à 9h00 et arrive à Lyon à 11h00, soit une durée de 2 heures, ce qui correspond exactement à la durée indiquée. Le passager monte à Paris audépart et descend à Lyon à l'arrivée, ce qui est compatible avec l'itinéraire du train. Aucune contradiction n'apparaît entre les horaires, la durée et le parcours du passager. Les informations sont suffisantes pour vérifier leur cohérence interne. La seule réserve est que la durée réelle d'un trajet Paris-Lyon peut varier selon le type de train, mais cela ne remet pas en cause la cohérence du scénario.\"}"
+  },
+  {
+    "id": "CT-029",
+    "response": "{\"category\": \"cohérentes\", \"confidence\": 97, \"explanation\": \"Le revenu mensuel est de 2000€. Les dépenses totales sont de 800€ (loyer) + 400€ (courses) + 300€ (charges fixes) = 1500€. Le solde restant est donc 2000€ - 1500€= 500€, ce qui correspond exactement au montant épargné indiqué. Les chiffres s'additionnent correctement et aucune contradiction n'apparaît. Les informations sont suffisantes pour vérifier ce calcul. La seule réserve est que l'énoncé ne précise pas si le revenu est net ou brut, ni si d'autres dépenses existent, mais cela n'affecte pas la cohérence interne des données.\"}"
+  },
+  {
+    "id": "CT-030",
+    "response": "{\"category\": \"cohérentes\", \"confidence\": 95, \"explanation\": \"Les informations s'accordent entre elles. Le coureur s'entraîne régulièrement (trois fois par semaine) depuis six mois, ce qui est une durée et une fréquence suffisantes pour progresser. Son temps sur 10 km est passé de 55 à 48 minutes, soit un gain de 7 minutes (environ 13 %), une amélioration réaliste. Le constat de l'entraîneur sur l'amélioration des performances correspond à cette évolution chiffrée. Aucun élément n'est contradictoire, et les données sont suffisantes pour conclure à leur cohérence.\"}"
+  }
+]

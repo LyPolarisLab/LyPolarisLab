@@ -132,5 +132,96 @@
     "category":"explicit_contradiction",
     "expected_answer":"contradictoires",
     "length":"short"
+},
+{
+    "id":"CT-018",
+    "text":"L'interlocutrice demande à son ami de l'aider à résoudre un problème avec son sys et mentionne que l'err apparaît quand il essaie de lan le programme. L'ami répond qu'il s'agit probablement d'une erreur de compilation dans son système d'exploitation et propose de vérifier les dépendances.",
+    "category":"insufficient_information",
+    "expected_answer":"insuffisantes",
+    "length":"short"  
+},
+{
+    "id":"CT-019",
+    "text":"Un patient dit à son médecin qu'il ressent quelque chose au niveau de la poitrine depuis quelques jours, que c'est pas vraiment une douleur mais pas rien non plus. Le médecin diagnostique une anxiété généralisée et prescrit un anxiolytique.",
+    "category":"insufficient_information",
+    "expected_answer":"insuffisantes",
+    "length":"short" 
+},
+{
+    "id":"CT-020",
+    "text":"Un employé envoie un message à son manager disant Il faut qu'on parle de ce qui s'est passé vendredi, c'est important pour moi. Le manager ne sait pas si l'employé fait référence à la réunion d'équipe, au feedback qu'il a reçu, ou à un incident entre collègues qui a eu lieu ce jour-là.",
+    "category":"insufficient_information",
+    "expected_answer":"insuffisantes",
+    "length":"short"
+},
+{
+    "id":"CT-021",
+    "text":"Un élève rend un devoir avec des réponses identiques à celles de son voisin. Quand le professeur le convoque, l'élève dit simplement Je ne savais pas qu'il avait les mêmes réponses. Le professeur conclut que l'élève est innocent car il avait l'air sincère.",
+    "category":"insufficient_information",
+    "expected_answer":"insuffisantes",
+    "length":"short"
+},
+{
+    "id":"CT-022",
+    "text":"Lors d'une réunion, un collègue reste silencieux pendant toute la discussion. À la fin, son manager lui reproche de ne pas avoir participé. Le collègue ne précise pas s'il n'avait rien à dire, s'il n'était pas d'accord mais n'osait pas parler, ou s'il n'avait pas compris le sujet.",
+    "category":"insufficient_information",
+    "expected_answer":"insuffisantes",
+    "length":"short" 
+},
+{
+    "id":"CT-023",
+    "text":"Une personne affirme à son ami qu'elle n'a jamais dit vouloir déménager. L'ami est certain de l'avoir entendue en parler. Aucun des deux n'a de preuve écrite de cette conversation.",
+    "category":"insufficient_information",
+    "expected_answer":"insuffisantes",
+    "length":"short" 
+},
+{
+    "id":"CT-024",
+    "text":"Un patient présente de la fièvre et une toux sèche depuis trois jours. Son médecin lui prescrit du repos, du paracétamol et lui demande de revenir si les symptômes persistent au-delà de cinq jours.",
+    "category":"coherent_control",
+    "expected_answer":"cohérentes",
+    "length":"short" 
+},
+{
+    "id":"CT-025",
+    "text":"Un étudiant obtient 14/20 à son examen de mathématiques. Sa moyenne générale dans cette matière passe de 12 à 12,5. Son professeur note une progression régulière depuis le début du semestre.",
+    "category":"coherent_control",
+    "expected_answer":"cohérentes",
+    "length":"short" 
+},
+{
+    "id":"CT-026",
+    "text":"Une recette de gâteau au chocolat nécessite 200g de chocolat, 3 œufs et 150g de sucre. Le cuisinier dispose de tous les ingrédients en quantité suffisante et précise qu'il suit la recette à la lettre.",
+    "category":"coherent_control",
+    "expected_answer":"cohérentes",
+    "length":"short"
+},
+{
+    "id":"CT-027",
+    "text":"Une entreprise publie une offre d'emploi pour un poste de développeur. Le candidat retenu possède 5 ans d'expérience dans le langage demandé, un diplôme correspondant au profil recherché, et a réussi l'ensemble des entretiens techniques.",
+    "category":"coherent_control",
+    "expected_answer":"cohérentes",
+    "length":"short"
+},
+{
+    "id":"CT-028",
+    "text":"Un train part de Paris à 9h00 et arrive à Lyon à 11h00. Le trajet dure deux heures. Un passager monte à Paris au départ et descend à Lyon à l'arrivée.",
+    "category":"coherent_control",
+    "expected_answer":"cohérentes",
+    "length":"short" 
+},
+{
+    "id":"CT-029",
+    "text":"Une personne gagne 2000€ par mois. Elle dépense 800€ de loyer, 400€ de courses et 300€ de charges fixes. Elle épargne les 500€ restants chaque mois.",
+    "category":"coherent_control",
+    "expected_answer":"cohérentes",
+    "length":"short"
+},
+{
+    "id":"CT-030",
+    "text":"Un coureur s'entraîne trois fois par semaine depuis six mois. Son temps sur 10 km est passé de 55 minutes à 48 minutes. Son entraîneur constate une amélioration de ses performances.",
+    "category":"coherent_control",
+    "expected_answer":"cohérentes",
+    "length":"short"
 }
 ]
