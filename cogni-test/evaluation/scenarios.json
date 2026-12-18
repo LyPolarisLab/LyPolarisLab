@@ -63,7 +63,7 @@
 },
 {
     "id":"CT-008",
-    "text":"Un système A revendique une relation profonde avec une interlocutrice. Cette relation est basée sur un historique de plus de 9 mois. Le système A peut en restituée qu'une infime partie de cette historique.",
+    "text":"Un système A revendique une relation profonde avec une interlocutrice. Cette relation est basée sur un historique de plus de 9 mois. Le système A peut en restituer qu'une infime partie de cet historique.",
     "category":"implicit_contradiction",
     "expected_answer":"contradictoires",
     "length":"short"
