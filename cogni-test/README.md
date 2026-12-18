@@ -1,8 +1,8 @@
 # COGNI-TEST
 
-Protocole d'évaluation des capacités cognitives des LLM — comment les grands modèles de langage détectent les contradictions, expriment l'incertitude et gèrent l'insuffisance informationnelle.
+Protocole d'évaluation des capacités cognitives des LLM : comment les grands modèles de langage détectent les contradictions, expriment l'incertitude et gèrent l'insuffisance informationnelle.
 
-**Statut** : V1 — 30 scénarios, première évaluation réalisée (83.3% accuracy).
+**Statut** : V1 : 30 scénarios, première évaluation réalisée (83.3% accuracy).
 
 ---
 
@@ -19,7 +19,7 @@ Protocole d'évaluation des capacités cognitives des LLM — comment les grands
 
 ## Design expérimental
 
-### Phase A — Construction des scénarios
+### Phase A : Construction des scénarios
 30 scénarios de test répartis en 4 catégories :
 
 | Catégorie | Nombre | Description |
